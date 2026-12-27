@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+src/f/
+src/t/
+src/i/
+src/index.html
+src/cues.json
+src/mix.wav
+.env*
+__pycache__/
+.DS_Store

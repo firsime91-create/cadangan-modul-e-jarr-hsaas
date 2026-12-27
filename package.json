@@ -1,0 +1,7 @@
+{
+  "name": "e-jarr-video",
+  "private": true,
+  "description": "Kod sumber video cadangan e-JARR HSAAS",
+  "scripts": { "render": "bash src/render.sh" },
+  "dependencies": { "lucide-static": "1.96.0", "playwright": "1.63.0" }
+}
